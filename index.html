@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas IPA Kelompok 1 - Tata Surya</title>
+    <style>
+        /* Gaya Desain Luar Angkasa yang Simpel & Keren */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(to bottom, #0f0f1a, #1a1a2e, #0f0f1a);
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            scroll-behavior: smooth; /* Biar pas di-klik/scan, efek scoll-nya mulus */
+        }
+
+        header {
+            background: rgba(15, 15, 26, 0.9);
+            border-bottom: 2px solid #00d2fc;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            color: #00d2fc;
+            letter-spacing: 2px;
+        }
+
+        .kelas {
+            font-size: 1.1rem;
+            color: #ccc;
+            margin-top: 5px;
+        }
+
+        /* Menu Navigasi */
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #16162a;
+            padding: 12px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 8px 15px;
+            margin: 0 5px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #00d2fc;
+            color: #101026;
+        }
+
+        /* Pembatas Konten Planet */
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .planet-card {
+            background: rgba(255, 255, 255, 0.05);
+            margin: 40px 0;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            /* Jarak tambahan di atas planet saat di-scroll otomatis lewat barcode */
+            scroll-margin-top: 80px; 
+        }
+
+        .merkurius { border-left: 5px solid #aaa; }
+        .venus { border-left: 5px solid #e39827; }
+        .bumi { border-left: 5px solid #2798e3; }
+        .mars { border-left: 5px solid #e34c27; }
+
+        h2 {
+            margin-top: 0;
+            font-size: 1.8rem;
+        }
+        
+        .merkurius h2 { color: #aaa; }
+        .venus h2 { color: #e39827; }
+        .bumi h2 { color: #2798e3; }
+        .mars h2 { color: #e34c27; }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Bagian Kelompok (Footer) */
+        footer {
+            background-color: #0f0f1a;
+            padding: 30px 20px;
+            border-top: 2px solid #333;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            max-width: 850px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .anggota-box {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .anggota-list {
+            columns: 2;
+            list-style-type: square;
+        }
+
+        .pembuat {
+            color: #00d2fc;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TUGAS IPA KELOMPOK 1</h1>
+        <div class="kelas">Kelas 7C - Anggota Planet Dalam</div>
+    </header>
+
+    <!-- Menu navigasi internal (pindah section tanpa ganti halaman) -->
+    <nav>
+        <a href="#merkurius">Merkurius</a>
+        <a href="#venus">Venus</a>
+        <a href="#bumi">Bumi</a>
+        <a href="#mars">Mars</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- PLANET 1: MERKURIUS -->
+        <div id="merkurius" class="planet-card merkurius">
+            <h2>🪐 1. Planet Merkurius</h2>
+            <p>Merkurius adalah planet terdekat dengan Matahari sekaligus planet terkecil di Tata Surya kita.</p>
+            <ul>
+                <li><strong>Karakteristik Fisik:</strong> Berbatu, penuh kawah mirip Bulan, dan tidak memiliki atmosfer tebal.</li>
+                <li><strong>Suhu:</strong> Ekstrem. Sangat panas di siang hari (430°C) dan sangat dingin di malam hari (-180°C).</li>
+                <li><strong>Waktu Revolusi:</strong> Hanya 88 hari (paling cepat mengitari Matahari).</li>
+                <li><strong>Satelit:</strong> Tidak memiliki satelit.</li>
+            </ul>
+        </div>
+
+        <!-- PLANET 2: VENUS -->
+        <div id="venus" class="planet-card venus">
+            <h2>🪐 2. Planet Venus</h2>
+            <p>Venus sering disebut sebagai "kembaran Bumi" karena ukurannya yang mirip, namun kondisinya sangat berbeda.</p>
+            <ul>
+                <li><strong>Karakteristik Fisik:</strong> Diliputi awan tebal karbon dioksida yang memerangkap panas (Efek Rumah Kaca global).</li>
+                <li><strong>Suhu:</strong> Planet terpanas di tata surya (mencapai 465°C), bahkan lebih panas dari Merkurius.</li>
+                <li><strong>Fakta Unik:</strong> Berotasi terbalik (Matahari terbit dari barat) dan berputar sangat lambat.</li>
+                <li><strong>Satelit:</strong> Tidak memiliki satelit.</li>
+            </ul>
+        </div>
+
+        <!-- PLANET 3: BUMI -->
+        <div id="bumi" class="planet-card bumi">
+            <h2>🌍 3. Planet Bumi</h2>
+            <p>Satu-satunya planet di Tata Surya yang diketahui memiliki kehidupan dan air dalam bentuk cair.</p>
+            <ul>
+                <li><strong>Atmosfer:</strong> Kaya akan nitrogen dan oksigen yang melindungi makhluk hidup dari radiasi berbahaya.</li>
+                <li><strong>Suhu:</strong> Ideal untuk kehidupan (rata-rata 15°C).</li>
+                <li><strong>Komposisi:</strong> 70% permukaannya adalah lautan.</li>
+                <li><strong>Satelit:</strong> Memiliki 1 satelit alami bernama <strong>Bulan</strong>.</li>
+            </ul>
+        </div>
+
+        <!-- PLANET 4: MARS -->
+        <div id="mars" class="planet-card mars">
+            <h2>🪐 4. Planet Mars</h2>
+            <p>Mars sering dijuluki sebagai "Planet Merah" karena warna permukaannya yang penuh dengan besi oksida (karatan).</p>
+            <ul>
+                <li><strong>Karakteristik Fisik:</strong> Dingin, kering, memiliki gunung berapi terbesar di Tata Surya (Olympus Mons).</li>
+                <li><strong>Atmosfer:</strong> Sangat tipis, didominasi gas karbon dioksida.</li>
+                <li><strong>Suhu:</strong> Rata-rata sangat dingin, sekitar -60°C.</li>
+                <li><strong>Satelit:</strong> Memiliki 2 satelit alami berukuran kecil, yaitu <strong>Phobos</strong> dan <strong>Deimos</strong>.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Bagian Info Kelompok -->
+    <footer>
+        <div class="footer-content">
+            <div class="anggota-box">
+                <h3>👥 Anggota Kelompok 1:</h3>
+                <ul class="anggota-list">
+                    <li>Haikal Rizky Aditya</li>
+                    <li>Ardan Rasendra Sutiko</li>
+                    <li>Azka Putra Falevi</li>
+                    <li>Diva Davit Prananda</li>
+                    <li>Zacky Hilmi Falevi</li>
+                    <li>Indah Priyanti Dewi Utami</li>
+                    <li>Livatul Janah</li>
+                    <li>Nafiza Clara Azkayra</li>
+                </ul>
+            </div>
+            <div class="anggota-box" style="text-align: right; min-width: 200px;">
+                <h3>💻 Web Developer:</h3>
+                <p class="pembuat">Haikal Rizky Aditya</p>
+                <p style="color: #aaa; font-size: 0.85rem;">© 2026 Kelas 7C</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
